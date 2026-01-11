@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training and Placement Management System</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">TPMS</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#register">Student Registration</a></li>
+                <li><a href="#jobs">Job Postings</a></li>
+                <li><a href="#tracking">Placement Tracking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Streamline Your Career Journey</h1>
+            <p>Automated management for registrations, job postings, and real-time placement tracking.</p>
+            <a href="#register" class="cta-button">Get Started</a>
+        </div>
+        <div class="stats">
+            <div class="stat"><i class="fas fa-users"></i><span id="students">0</span> Students Registered</div>
+            <div class="stat"><i class="fas fa-briefcase"></i><span id="jobs-count">0</span> Jobs Posted</div>
+            <div class="stat"><i class="fas fa-trophy"></i><span id="placements">0</span> Placements Tracked</div>
+        </div>
+    </section>
+
+    <section id="register" class="section">
+        <h2>Student Registration</h2>
+        <form id="registration-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="course" placeholder="Course/Program" required>
+            <button type="submit">Register</button>
+        </form>
+        <div id="registration-list"></div>
+    </section>
+
+    <section id="jobs" class="section">
+        <h2>Job Postings</h2>
+        <form id="job-form">
+            <input type="text" id="job-title" placeholder="Job Title" required>
+            <input type="text" id="company" placeholder="Company" required>
+            <textarea id="description" placeholder="Job Description" required></textarea>
+            <button type="submit">Post Job</button>
+        </form>
+        <div id="job-list"></div>
+    </section>
+
+    <section id="tracking" class="section">
+        <h2>Placement Tracking</h2>
+        <form id="tracking-form">
+            <input type="text" id="student-name" placeholder="Student Name" required>
+            <input type="text" id="job-applied" placeholder="Job Applied For" required>
+            <select id="status">
+                <option value="Applied">Applied</option>
+                <option value="Interviewed">Interviewed</option>
+                <option value="Placed">Placed</option>
+            </select>
+            <button type="submit">Update Status</button>
+        </form>
+        <div id="tracking-list"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Training and Placement Management System. Contact: info@tpms.com</p>
+    </footer>
+
+    <script src="form.js"></script>
+</body>
+</html>
